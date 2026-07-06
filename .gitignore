@@ -1,0 +1,29 @@
+# Datos y salidas locales
+ENTRADA/
+SALIDA/
+REVISION_FORMULAS/
+REVISION_HOJA_GASTOS/
+
+# No subir documentos medicos ni soportes
+*.pdf
+*.PDF
+*.xlsx
+*.xls
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Mantener archivos de proyecto
+!.gitignore
+!main.py
+!requirements.txt
+!proceso.log
